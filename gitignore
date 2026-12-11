@@ -1,0 +1,23 @@
+# Generated output files
+addresses*.txt
+bit*.txt
+output*.txt
+result*.txt
+*.log
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# CUDA build artifacts
+*.cu.o
+*.cubin
+*.ptx
+*.nbi
+*.nbc
+
+# Editors / IDE
+.idea/
+.vscode/
+*.swp
